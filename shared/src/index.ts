@@ -4,6 +4,7 @@ export {
   LOGS_DIR,
   RESUME_DIR,
   FAVICONS_DIR,
+  ADBLOCK_DIR,
   INSTANCES_DIR,
   SOCKETS_DIR,
   agentBrowserSession,
@@ -23,14 +24,20 @@ export { setSitePermission, sitePermission } from "./site-permissions";
 export type { SitePermission } from "./site-permissions";
 export { listInstances, removeInstance, upsertInstance } from "./instances";
 export {
+  adblockAllowlist,
+  adblockEnabled,
   anonymousId,
   lastActiveDay,
   lastLaunchDay,
   lastSeenVersion,
+  setAdblockAllowlist,
+  setAdblockEnabled,
   setLastActiveDay,
   setLastLaunchDay,
   setLastSeenVersion,
 } from "./app-state";
+export { listResumeSessions, resumeSession, saveResumeSession } from "./resume";
+export type { ResumeSession, ResumeTab } from "./resume";
 export { TERMINAL_SOCKET_ENV, TERMINAL_SOCKET_PROTOCOL, socketTerminal, terminalSocket } from "./terminal-socket";
 export { fetchLatestRelease, installedByHomebrew, installedChannel, installedVersion, upgradeCommand } from "./release";
 export type { LatestRelease } from "./release";

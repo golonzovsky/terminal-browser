@@ -23,6 +23,9 @@ Options:
   --allow-clipboard-read
                         Lets websites read from clipboard.
   --transparent         Draw websites with no background colors as transparent pixels
+  --no-adblock          Turn off ad and tracker blocking for this browser
+  --resume <id>         Reopen the tabs from a previous session. The id is printed
+                        when that session exits, and is kept for a week.
 
 Examples:
   terminal-browser open localhost:3000
