@@ -139,9 +139,9 @@ export async function runDaemon(cdpPort: number | null): Promise<void> {
               cdpPort,
               launcher: message.launcher ?? null,
               resumeToken,
-              onClose: (code) => {
+              onClose: (code, resume) => {
                 forget(sessionKey);
-                reply({ event: "closed", code });
+                reply({ event: "closed", code, resume: resume ?? undefined });
                 connection.end();
                 scheduleIdleExit();
               },
